@@ -4,7 +4,13 @@
 
 EBP is an all-in-one workspace concept for people and teams running digital businesses. This repository contains the interactive product preview, not a production-ready service.
 
-## Preview
+## Live development site
+
+Open EBP at: https://ebp-platform.pages.dev
+
+The site is hosted as a separate Cloudflare Pages project and tracks the `preview/ebp-platform` branch. Commits pushed to that branch trigger a new deployment automatically. The stable URL remains the same; allow the deployment to finish after each change before refreshing.
+
+## Preview contents
 
 The current preview is a responsive React + Vite dashboard with:
 - Overview dashboard, sample KPIs, revenue chart, setup checklist and activity feed.
@@ -28,9 +34,9 @@ npm run preview
 
 ## Development branch
 
-Active preview branch: `preview/ebp-platform`
+Active development branch: `preview/ebp-platform`
 
-All preview work stays on this branch. Do not merge to `main`, connect production services, or deploy production until the owner has reviewed and approved the consolidated preview.
+All work stays on this branch. Do not merge to `main` or connect production services until the owner has reviewed and approved the consolidated application.
 
 ## Product direction
 
